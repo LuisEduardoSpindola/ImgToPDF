@@ -1,0 +1,6 @@
+@ImgToPDF_HostAddress = http://localhost:5182
+
+GET {{ImgToPDF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
